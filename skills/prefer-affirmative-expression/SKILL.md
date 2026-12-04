@@ -7,6 +7,16 @@ description: Use when drafting or revising assistant responses, reviews, specifi
 
 When choosing how to express a point, use an affirmative formulation if it states the intended behavior as precisely and with the same force.
 
+## 呼び出し経路
+
+| 大分類 | 詳細分類 |
+| --- | --- |
+| チャット回答 | 回答や説明を書く |
+| 文書の作成・改訂 | 規則・仕様・技術文書を書く |
+| レビュー | レビュー所見を書く |
+| スキル管理 | スキルの手順を書く |
+| 運用・保守 | PR の本文やコメントを書く |
+
 ## Core rule
 
 For each generated statement, identify the action, state, condition, boundary, or fact it should convey.

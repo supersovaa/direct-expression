@@ -7,6 +7,14 @@ description: Use when drafting or revising rules, specifications, instructions, 
 
 When drafting or editing a rule, check what each negative sentence adds. A prohibition or exception may carry independent meaning. A sentence that merely repeats the boundary already set by a positive rule can go.
 
+## 呼び出し経路
+
+| 大分類 | 詳細分類 |
+| --- | --- |
+| 文書の作成・改訂 | 規則・仕様・技術文書を書く |
+| レビュー | レビュー所見を書く |
+| スキル管理 | スキルの手順を書く |
+
 ## Core rule
 
 Prefer one operative rule that directly states the condition, action, outcome, or boundary.
